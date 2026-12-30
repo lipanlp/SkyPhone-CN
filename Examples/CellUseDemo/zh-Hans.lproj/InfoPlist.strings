@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "实时共享使用视频组件，屏幕共享无需摄像头，你可以拒绝此权限。";
+"NSMicrophoneUsageDescription" = "实时会话期间向 OpenAI 共享麦克风声音。";
+"NSLocalNetworkUsageDescription" = "通过本地网络查找并配对这台 iPhone，以便用语音控制手机。";

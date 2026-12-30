@@ -1,0 +1,40 @@
+cell-use
+Copyright 2026 Raynan Wuyep and cell-use contributors.
+
+Original project code is licensed under the Apache License, Version 2.0.
+Third-party components retain their own licenses and copyright notices.
+See THIRD_PARTY_NOTICES.md and Licenses/.
+
+Spoken replies include code adapted from Mobile Dive 1.0 (27), copyright
+2026 PallavAg, Apache License 2.0, https://github.com/PallavAg/mobile-dive
+(commit 2c44d55). See SkyVoice.txt for dependency and voice credits.
+
+Mobile Dive
+Copyright 2026 PallavAg
+SkyPhone adapts MicWatch and QuietLimit from iOS/App/ControlRecovery.swift
+at https://github.com/PallavAg/mobile-dive/tree/8fcd2f3 under Apache-2.0.
+
+Mobile Dive
+Copyright 2026 PallavAg
+Apache License, Version 2.0 (see LICENSE).
+SkyPhone adapts the call recovery policy from FlightLive and PhoneSession at
+https://github.com/PallavAg/mobile-dive/tree/8fcd2f3/iOS/App
+for peer replacement, bounded retries and last-answer context.
+
+Mobile Dive
+Copyright 2026 PallavAg
+Apache License, Version 2.0 (see LICENSE).
+SkyPhone adapts OwnerAsk, PhoneSession and SessionNotices from
+https://github.com/PallavAg/mobile-dive/tree/8fcd2f3/iOS/App
+for bounded owner requests, typed answers and notification routing.
+
+SkyPhone CN, community derivative
+Based on anandx/skydive-ios, tag testflight/0.30.0-122 (2f957e9).
+Chinese translations, local command aliases and external-loopback design
+adapted from wznyun/skydive-ios (9979c8a), licensed under Apache-2.0.
+Local changes include bilingual resources, Chinese OCR, separate build
+profiles, external route verification, and tests. See README.md.
+
+This distribution uses original SkyPhone CN artwork in place of the
+upstream personal build's images. The public configuration uses example
+bundle identifiers. See the repository README for build instructions.

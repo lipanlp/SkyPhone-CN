@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "SkyPhone AI uses a video library for live screen sharing. Screen sharing does not use your camera. You can deny camera access.";
+"NSMicrophoneUsageDescription" = "Share your voice with OpenAI during a live session.";
+"NSLocalNetworkUsageDescription" = "SkyPhone uses the local network to find and pair with this iPhone so you can control it by voice.";
